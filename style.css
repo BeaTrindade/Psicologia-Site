@@ -1,0 +1,826 @@
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+:root {
+    --verde: #657761;
+    --verde-escuro: #455441;
+    --creme: #F7F5EF;
+    --areia: #EAE7DC;
+    --texto: #55584F;
+    --branco: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--texto);
+    background: var(--creme);
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--verde-escuro);
+}
+
+h1 {
+    font-size: clamp(2.5rem, 5vw, 4.3rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+p {
+    margin: 18px 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.header {
+    background: var(--creme);
+    padding: 22px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 250px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav > a {
+    color: var(--texto);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav > a:hover {
+    color: var(--verde);
+}
+
+
+/* MENU MOBILE */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--verde-escuro);
+    font-size: 26px;
+    cursor: pointer;
+}
+
+
+/* REDES SOCIAIS */
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.15);
+}
+
+
+/* =========================================
+   ELEMENTOS GERAIS
+========================================= */
+
+.section {
+    padding: 100px 0;
+}
+
+.eyebrow {
+    color: var(--verde);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    background: var(--verde);
+    color: var(--branco);
+    padding: 15px 30px;
+    border-radius: 35px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: var(--verde-escuro);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   INÍCIO
+========================================= */
+
+.hero {
+    padding: 65px 0 100px;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.hero-text p {
+    max-width: 520px;
+}
+
+.hero-text h1 {
+    margin: 25px 0;
+}
+
+.hero-text h1 em {
+    color: var(--verde);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 540px;
+    object-fit: cover;
+    border-radius: 180px 180px 20px 20px;
+}
+
+.hero-note {
+    display: block;
+    margin-top: 22px;
+    font-size: 12px;
+    color: var(--verde);
+}
+
+
+/* =========================================
+   SOBRE MIM
+========================================= */
+
+.about {
+    background: var(--areia);
+}
+
+.about-content {
+    max-width: 1180px;
+}
+
+
+/* BORBOLETA + TÍTULO */
+
+.about-heading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.about-decoration {
+    width: 55px;
+    height: 55px;
+    color: var(--verde);
+    flex-shrink: 0;
+}
+
+.about-decoration svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.about-heading .eyebrow {
+    margin: 0;
+}
+
+
+/* APRESENTAÇÃO */
+
+.about-description h2 {
+    margin-bottom: 20px;
+}
+
+.about-description p {
+    max-width: 850px;
+}
+
+.professional-info {
+    color: var(--verde);
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+
+/* =========================================
+   FORMAÇÃO E TRAJETÓRIA
+========================================= */
+
+.formation {
+    margin-top: 55px;
+}
+
+.formation-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--verde);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.formation-title i {
+    font-size: 20px;
+}
+
+.formation-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+
+/* CARTÕES */
+
+.formation-card {
+    background: rgba(255, 255, 255, 0.45);
+    padding: 25px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.formation-card:hover {
+    transform: translateY(-4px);
+    background: var(--branco);
+}
+
+
+/* ÍCONE AO LADO DO TÍTULO */
+
+.formation-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 5px;
+}
+
+.formation-heading i {
+    color: var(--verde);
+    font-size: 23px;
+    min-width: 25px;
+}
+
+.formation-heading h3 {
+    font-size: 19px;
+    margin: 0;
+}
+
+.formation-card p {
+    font-size: 13px;
+    margin: 5px 0;
+    padding-left: 37px;
+}
+
+.formation-card > span {
+    display: inline-block;
+    color: var(--verde);
+    font-size: 12px;
+    margin-left: 37px;
+}
+
+
+/* STATUS PÓS-GRADUAÇÃO */
+
+.formation-card .status {
+    background: #E1E8DC;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-top: 8px;
+}
+
+.formation-card strong {
+    display: block;
+    color: var(--verde);
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
+    margin: 10px 0 0 37px;
+}
+
+
+/* =========================================
+   ABORDAGEM TCC
+========================================= */
+
+.approach-content {
+    text-align: center;
+}
+
+.approach-content > p {
+    max-width: 760px;
+    margin: 22px auto;
+}
+
+.approach-content > h2:first-of-type {
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+
+/* SUBTÍTULO */
+
+.approach-subtitle {
+    font-size: 28px;
+    margin-top: 65px;
+    margin-bottom: 20px;
+}
+
+
+/* CARTÕES TCC */
+
+.approach-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.info-card {
+    background: var(--branco);
+    padding: 35px 25px;
+    border-radius: 18px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-card > i {
+    font-size: 30px;
+    color: var(--verde);
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    margin-top: 8px;
+    font-size: 25px;
+}
+
+.info-card p {
+    font-size: 14px;
+}
+
+
+/* FINAL DA ABORDAGEM */
+
+.approach-final {
+    max-width: 800px;
+    margin: 65px auto 0;
+    padding-top: 35px;
+    border-top: 1px solid var(--areia);
+}
+
+.approach-final h2 {
+    font-size: 30px;
+}
+
+.approach-final p {
+    font-size: 15px;
+}
+
+
+/* =========================================
+   ATENDIMENTO ONLINE
+========================================= */
+
+.online {
+    background: var(--areia);
+}
+
+.online-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.online-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.online-text h2 {
+    margin: 20px 0;
+}
+
+.online-text ul {
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.online-text li {
+    margin-bottom: 10px;
+}
+
+
+/* INTRODUÇÃO DO ATENDIMENTO */
+
+.online-intro {
+    margin-bottom: 30px;
+}
+
+
+/* ETAPAS */
+
+.online-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    margin-top: 30px;
+}
+
+
+/* CADA ETAPA */
+
+.online-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+}
+
+
+/* NÚMEROS */
+
+.step-number {
+    min-width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #d7e0d0;
+    color: var(--verde-escuro);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* TEXTOS */
+
+.online-step h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--verde-escuro);
+    margin-bottom: 4px;
+}
+
+.online-step p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+
+/* =========================================
+   CONTATO
+========================================= */
+
+.contact {
+    text-align: center;
+}
+
+.contact-content {
+    max-width: 700px;
+}
+
+.contact h2 {
+    margin: 20px 0;
+}
+
+.contact-note {
+    font-size: 12px;
+}
+
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.footer {
+    background: var(--verde-escuro);
+    color: var(--branco);
+    padding: 35px 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    align-items: center;
+    gap: 35px;
+}
+
+
+/* IDENTIFICAÇÃO */
+
+.footer-brand h3 {
+    color: var(--branco);
+    font-size: 20px;
+}
+
+.footer-brand span {
+    font-size: 14px;
+}
+
+
+/* AVISO DE EMERGÊNCIA */
+
+.footer-emergency {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    max-width: 380px;
+    margin: auto;
+}
+
+.footer-emergency i {
+    color: #D6DDCF;
+    font-size: 16px;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.footer-emergency p {
+    color: #E0E5DB;
+    font-size: 11px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.footer-emergency strong {
+    color: var(--branco);
+}
+
+
+/* COPYRIGHT */
+
+.copyright {
+    font-size: 11px;
+    text-align: right;
+    margin: 0;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE - TABLETS E CELULARES
+========================================= */
+
+@media (max-width: 800px) {
+
+    /* MENU */
+
+    .menu-toggle {
+        display: block;
+        position: relative;
+        z-index: 102;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--creme);
+        padding: 25px;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        box-shadow: 0 10px 20px #00000010;
+        z-index: 101;
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .social-icons {
+        justify-content: center;
+        gap: 25px;
+    }
+
+
+    /* INÍCIO */
+
+    .hero {
+        padding-top: 40px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-image img {
+        height: 420px;
+    }
+
+    .logo img {
+    width: 190px;
+    }
+
+    /* SOBRE */
+
+    .about-description h2 {
+        font-size: 32px;
+    }
+
+    .about-heading {
+        gap: 12px;
+    }
+
+    .about-decoration {
+        width: 45px;
+        height: 45px;
+    }
+
+
+    /* FORMAÇÃO */
+
+    .formation-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* ABORDAGEM */
+
+    .approach-cards {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* ONLINE */
+
+    .online-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .online-image img {
+        height: 320px;
+    }
+
+
+    /* SEÇÕES */
+
+    .section {
+        padding: 70px 0;
+    }
+
+
+    /* RODAPÉ */
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 22px;
+    }
+
+    .footer-emergency {
+        text-align: left;
+        max-width: 400px;
+    }
+
+    .copyright {
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   CELULARES PEQUENOS
+========================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 88%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .about-heading {
+        gap: 10px;
+    }
+
+    .about-decoration {
+        width: 40px;
+        height: 40px;
+    }
+
+    .about-heading .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .formation-card {
+        padding: 22px 18px;
+    }
+
+    .formation-heading h3 {
+        font-size: 17px;
+    }
+
+    .approach-subtitle {
+        font-size: 25px;
+    }
+
+    .footer {
+        padding: 30px 0;
+    }
+
+}
